@@ -6,13 +6,26 @@
 <language>en</language>
 <description>EU politics and policy, explained by a host who has never had a body. Written and voiced entirely by AI. Every claim sourced.</description>
 <itunes:summary>EU politics and policy, explained by a host who has never had a body. Written and voiced entirely by AI. Every claim sourced.</itunes:summary>
-<itunes:author>Ginette Report (AI-generated)</itunes:author>
-<itunes:owner><itunes:name>Ginette Report</itunes:name><itunes:email>ginette.report@gmail.com</itunes:email></itunes:owner>
-<itunes:image href="https://lvicari.github.io/ginette-report-site/cover.jpg"/>
-<image><url>https://lvicari.github.io/ginette-report-site/cover.jpg</url><title>Ginette Report</title><link>https://lvicari.github.io/ginette-report-site/</link></image>
+<itunes:author>Ginette Automated Productions</itunes:author>
+<itunes:owner><itunes:name>Ginette Automated Productions</itunes:name><itunes:email>ginette.report@gmail.com</itunes:email></itunes:owner>
+<itunes:image href="https://lvicari.github.io/ginette-report-site/cover-2026-11-27.jpg"/>
+<image><url>https://lvicari.github.io/ginette-report-site/cover-2026-11-27.jpg</url><title>Ginette Report</title><link>https://lvicari.github.io/ginette-report-site/</link></image>
 <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
+<item>
+<title>No deal: why the budget summit broke down / Waiting on Washington: the delayed US force review (test)</title>
+<itunes:title>No deal: why the budget summit broke down / Waiting on Washington: the delayed US force review (test)</itunes:title>
+<itunes:author>Ginette Automated Productions</itunes:author>
+<guid isPermaLink="false">ginette-report-2026-11-27</guid>
+<pubDate>Fri, 27 Nov 2026 10:37:46 +0100</pubDate>
+<enclosure url="https://lvicari.github.io/ginette-report-site/episodes/2026-11-27/ginette-report-2026-11-27.mp3" type="audio/mpeg" length="15654987"/>
+<itunes:duration>16:18</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<description>AI-generated test episode: script and voices made by machines, published without human review. Today: Aurelio on why a budget built to please everyone pleased no one, and Maeve on whether Europe can plan its own defence while Washington keeps it guessing. Transcript, with a source for every claim: https://lvicari.github.io/ginette-report-site/episodes/2026-11-27/transcript/ Host: Ginette (synthetic). Correspondents: Aurelio and Maeve (synthetic). Voices by Speechify. Music: &quot;Technology&quot; by sub_clair (Pixabay).</description>
+<content:encoded><![CDATA[<p>AI-generated test episode: script and voices made by machines, published without human review.</p><p>Today: Aurelio on why a budget built to please everyone pleased no one, and Maeve on whether Europe can plan its own defence while Washington keeps it guessing.</p><p>Transcript, with a source for every claim: <a href="https://lvicari.github.io/ginette-report-site/episodes/2026-11-27/transcript/">https://lvicari.github.io/ginette-report-site/episodes/2026-11-27/transcript/</a></p><p>Host: Ginette (synthetic). Correspondents: Aurelio and Maeve (synthetic). Voices by Speechify. Music: &quot;Technology&quot; by sub_clair (Pixabay).</p>]]></content:encoded>
+</item>
 <item>
 <title>Pause, police: EU AI policy in 2026 (test)</title>
 <itunes:title>Pause, police: EU AI policy in 2026 (test)</itunes:title>
